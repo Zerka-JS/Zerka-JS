@@ -1,16 +1,17 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Zerka-JS/Zerka-JS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="https://zerka.info"><img src="assets/zerka.svg" alt="ZERKA, écrit sur les touches d’une boîte à rythmes" width="100%" /></a>
 
-Here are some ideas to get you started:
+<img src="assets/whoami.svg" alt="Zerka, objectif Epitech. Code, son, desktop." width="480" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Lycéen, objectif **Epitech** · je co-développe [**REKA**](https://github.com/1337133713377/reka), une console de mixage pour Windows, avec [**1337**](https://github.com/1337133713377).
+
+Je fais du son, et je code les outils qui vont avec. [**INFO**](https://zerka.info)
+
+<a href="https://github.com/1337133713377/reka"><img src="https://raw.githubusercontent.com/1337133713377/reka/main/reaper_mixer/assets/reka_mark.png" alt="REKA" width="150" /></a>
+
+<img src="https://skillicons.dev/icons?i=py,html,css,bash,linux,git,js,c&theme=dark" height="28" alt="Python · HTML · CSS · Bash · Linux · Git · JavaScript · C" />
+
+<a href="https://soundcloud.com/zerka-256240219/zerka-liberty"><img src="assets/liberty.svg" alt="Liberty, mon morceau house, à écouter sur SoundCloud" width="100%" /></a>
+
+</div>
